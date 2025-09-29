@@ -1,0 +1,177 @@
+
+/*========== XL-DESKTOP : BETWEEN 1200px TO 1500PX. ==========*/
+@media (min-width: 1200px) and (max-width: 1500px) {
+   /* GLOBAL */
+   h1 {
+      font-size: 75px;
+   }
+   h2 {
+      font-size: 53px;
+   }
+   h3 {
+      font-size: 30px;
+   }
+   .container {
+      max-width: 1120px;
+   }
+   /* GLOBAL// */
+
+   /* SERVICE */
+   .service-item h1 {
+      font-size: 115px;
+   }
+   .box-text {
+      font-size: 45px;
+   }
+   /* SERVICE// */
+}
+
+/*========== LG + MD : BETWEEN 768PX TO 1199PX. ==========*/
+@media (min-width: 768px) and (max-width: 1199px) {
+   /* GLOBAL */
+   h1 {font-size: 45px;}
+   h2 {font-size: 38px;}
+   h3 {font-size: 26px;}
+   h4 {font-size: 22px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 15px;}
+   body {
+      font-size: 15px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .mainmenu li a {
+      font-size: 1.15em;
+      padding: 1em;
+      display: inline-block;
+   }
+   /* HEADER AREA// */
+
+   /* SERIVCE AREA */
+   .service-item h1 {
+      font-size: 105px;
+   }
+   .service-item h3 i {
+      font-size: 1.3em;
+   }
+   .box-text {
+      font-size: 38px;
+   }
+   /* SERIVCE AREA// */
+
+   /* FOOTER AREA */
+   .address-text p {
+      font-size: 1.3em;
+   }
+   .social-link {
+      font-size: 2.5em;
+   }
+   /* FOOTER AREA// */
+}
+
+/*========== LG-DESKTOP : BETWEEN 992PX TO 1199px. ==========*/
+@media (min-width: 992px) and (max-width: 1199px) {
+   /* GLOBAL */
+   .container {
+      max-width: 920px;
+   }
+   /* GLOBAL// */
+}
+
+/*========== MD-TABLET : BETWEEN 768PX TO 991PX ==========*/
+@media (min-width: 768px) and (max-width: 991px) {
+   /* GLOBAL */
+   .container {
+      max-width: 750px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .header-area .container {
+      max-width: 100%;
+   }
+   .header-right {
+      padding-right: 6.3em;
+   }
+   /* HEADER AREA// */
+
+   /* SERIVCE AREA */
+   .service-item h3 {
+      font-size: 20px;
+   }
+   /* SERIVCE AREA// */
+}
+
+/*========== SMALL MOBILE : SMALLER THEN 767PX ==========*/
+@media (max-width: 767px) {
+   /* GLOBAL */
+   h1 {font-size: 32px;}
+   h2 {font-size: 26px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 20px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .header-area .container {
+      max-width: 100%;
+   }
+   .header-right {
+      padding-right: 4.3em;
+   }
+   .site-btn {
+      font-size: 1em;
+   }
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .hero-slider .slick-list {
+      padding: 0 15% 0 0;
+   }
+   /* HERO AREA// */
+
+   /* SERVICE AREA */
+   .service-item h1 {
+      font-size: 80px;
+   }
+   .box-text {
+      font-size: 25px;
+   }
+   /* SERVICE AREA// */
+
+   /* TESTIMONY AREA */
+   .testimony-slider .slick-list {
+      padding: 0 5% 0 0;
+   }
+   .testimony-slide {
+      padding: 2.5em;
+      flex-direction: column;
+   }
+   .user-img {
+      margin-right: 0;
+      margin-bottom: .8em;
+   }
+   /* TESTIMONY AREA// */
+
+   /* FOOTER AREA */
+   .address-text p {
+      font-size: 1.4em;
+   }
+   .social-link {
+      font-size: 2.5em;
+   }
+   /* FOOTER AREA// */
+}
+
+/*========== LARGE MOBILE : BETWEEN 480PX TO 767PX ==========*/
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
